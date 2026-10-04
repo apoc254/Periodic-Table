@@ -1,6 +1,6 @@
 Blacksmith Periodic Table — Project Overview
 Core idea:  
-You and I designed a fully interactive periodic table web app that merges real chemical data with metallurgy‑specific properties relevant to blacksmiths, bladesmiths, and metalworkers. Instead of being a purely academic chemistry tool, this table acts as a material‑selection and alloy‑design assistant.
+I designed a fully interactive periodic table web app that merges real chemical data with metallurgy‑specific properties relevant to blacksmiths, bladesmiths, and metalworkers. Instead of being a purely academic chemistry tool, this table acts as a material‑selection and alloy‑design assistant.
 
 1. Purpose and Vision
 The project aims to:
